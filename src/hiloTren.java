@@ -12,7 +12,7 @@ public class hiloTren extends Thread{
     private List<String> ruta;
     private EstadoTren estado = EstadoTren.PREPARADO;
     private String tramoActual = null;
-    private int estacionesVisitadas;
+    private int estacionesVisitadas = 0;
     private long tiempoTotalRecorrido = 0;
 
     public hiloTren(int id, TipoTren tipo, String origen, String destino, Double velocidad, List<String> ruta) {
