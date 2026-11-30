@@ -1,0 +1,11 @@
+package HELPERS;
+
+public enum EstadoTren {
+    PREPARADO,
+    EN_MARCHA,
+    ESPERANDO_VIA,
+    ESPERANDO_SEMAFORO,
+    EN_ESTACION,
+    CAMBIANDO_VIA,
+    FINALIZADO
+}
