@@ -14,4 +14,53 @@ public class hiloTren extends Thread{
     private String tramoActual = null;
     private int estacionesVisitadas;
     private long tiempoTotalRecorrido = 0;
+
+    public hiloTren(int id, TipoTren tipo, String origen, String destino, Double velocidad, List<String> ruta) {
+        this.id = id;
+        this.tipo = tipo;
+        this.origen = origen;
+        this.destino = destino;
+        this.velocidad = velocidad;
+        this.ruta = ruta;
+    }
+
+    public int getIdtren() {
+        return id;
+    }
+
+    public TipoTren getTipo() {
+        return tipo;
+    }
+
+    public String getOrigen() {
+        return origen;
+    }
+
+    public String getDestino() {
+        return destino;
+    }
+
+    public Double getVelocidad() {
+        return velocidad;
+    }
+
+    public List<String> getRuta() {
+        return ruta;
+    }
+
+    public void setTiempoTotalRecorrido(long tiempoTotalRecorrido) {
+        this.tiempoTotalRecorrido = tiempoTotalRecorrido;
+    }
+
+    public void setEstacionesVisitadas(int estacionesVisitadas) {
+        this.estacionesVisitadas = estacionesVisitadas;
+    }
+
+    public void setTramoActual(String tramoActual) {
+        this.tramoActual = tramoActual;
+    }
+
+    public void setEstado(EstadoTren estado) {
+        this.estado = estado;
+    }
 }
