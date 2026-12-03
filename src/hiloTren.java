@@ -6,8 +6,8 @@ import java.util.List;
 public class hiloTren extends Thread{
     private int id;
     private TipoTren tipo;
-    private String origen;
-    private String destino;
+    private Estacion origen;
+    private Estacion destino;
     private Double velocidad;
     private List<String> ruta;
     private EstadoTren estado = EstadoTren.PREPARADO;
@@ -15,7 +15,7 @@ public class hiloTren extends Thread{
     private int estacionesVisitadas = 0;
     private long tiempoTotalRecorrido = 0;
 
-    public hiloTren(int id, TipoTren tipo, String origen, String destino, Double velocidad, List<String> ruta) {
+    public hiloTren(int id, TipoTren tipo, Estacion origen, Estacion destino, Double velocidad, List<String> ruta) {
         this.id = id;
         this.tipo = tipo;
         this.origen = origen;
@@ -32,11 +32,11 @@ public class hiloTren extends Thread{
         return tipo;
     }
 
-    public String getOrigen() {
+    public Estacion getOrigen() {
         return origen;
     }
 
-    public String getDestino() {
+    public Estacion getDestino() {
         return destino;
     }
 
