@@ -9,13 +9,13 @@ public class hiloTren extends Thread{
     private Estacion origen;
     private Estacion destino;
     private Double velocidad;
-    private List<String> ruta;
+    private List<TramoVia> ruta;
     private EstadoTren estado = EstadoTren.PREPARADO;
     private String tramoActual = null;
     private int estacionesVisitadas = 0;
     private long tiempoTotalRecorrido = 0;
 
-    public hiloTren(int id, TipoTren tipo, Estacion origen, Estacion destino, Double velocidad, List<String> ruta) {
+    public hiloTren(int id, TipoTren tipo, Estacion origen, Estacion destino, Double velocidad, List<TramoVia> ruta) {
         this.id = id;
         this.tipo = tipo;
         this.origen = origen;
@@ -44,7 +44,7 @@ public class hiloTren extends Thread{
         return velocidad;
     }
 
-    public List<String> getRuta() {
+    public List<TramoVia> getRuta() {
         return ruta;
     }
 
